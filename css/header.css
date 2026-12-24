@@ -1,0 +1,63 @@
+.logo,
+.logow {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33333;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #2e2f42;
+  text-decoration: none;
+}
+.logow {
+  color: #4d5ae5;
+}
+.navigation {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+  display: flex;
+  gap: 40px;
+  margin-left: 76px;
+}
+.nav-link {
+  color: #2e2f42;
+  display: block;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.address-link {
+  color: inherit;
+}
+.address {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #434455;
+  font-style: normal;
+  display: flex;
+  gap: 40px;
+}
+
+.address-mg {
+  margin-left: auto;
+}
+.page-header {
+  border-bottom: 1px solid #e7e9fc;
+}
+.header-align {
+  display: flex;
+  align-items: center;
+}
+.address-link:hover,
+.address-link:focus {
+  color: #404bbf;
+}
+.nav-link:hover,
+.nav-link:focus {
+  color: #404bbf;
+}
