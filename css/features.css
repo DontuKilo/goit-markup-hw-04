@@ -14,13 +14,19 @@
   letter-spacing: 0.02em;
   color: #434455;
 }
-.features-pd {
-  padding-top: 120px;
-  padding-bottom: 120px;
-}
 .feature-item {
   width: calc((100% - 72px) / 4);
 }
 .features-titles {
   margin-bottom: 8px;
+}
+.icon-border {
+  background-color: #f4f4fd;
+  border: 1px solid #8e8f99;
+  border-radius: 4px;
+  height: 112px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
