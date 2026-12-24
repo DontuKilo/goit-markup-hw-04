@@ -53,7 +53,7 @@
 
 .footer-container {
   display: flex;
-  align-items: baseline;
+  align-items: first baseline;
 }
 .logo-copyright {
   margin-right: 120px;
